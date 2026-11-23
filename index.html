@@ -31,7 +31,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="spreck79 3.1">
   <link rel="icon" href="assets/icon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <div id="dos-screen"><div id="dos-term"></div></div>
@@ -64,12 +64,13 @@
     </div>
   </div>
 
-  <script src="js/fs.js"></script>
-  <script src="js/icons.js"></script>
-  <script src="js/wm.js"></script>
-  <script src="js/dos.js"></script>
-  <script src="js/apps.js"></script>
-  <script src="js/backlog.js"></script>
-  <script src="js/shell.js"></script>
+  <!-- Bump ?v= on every push so browsers fetch the new files instead of a cached copy. -->
+  <script src="js/fs.js?v=6"></script>
+  <script src="js/icons.js?v=6"></script>
+  <script src="js/wm.js?v=6"></script>
+  <script src="js/dos.js?v=6"></script>
+  <script src="js/apps.js?v=6"></script>
+  <script src="js/backlog.js?v=6"></script>
+  <script src="js/shell.js?v=6"></script>
 </body>
 </html>
