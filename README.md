@@ -34,9 +34,8 @@ Before each push, bump the `?v=` number on the script and style links in `site/i
   - `assets/`: logos, icons and the link preview picture the page uses.
   - `CNAME`: the os.spreck79.com address.
 - `tools/serve.js`: the local preview server.
-- `docs/`: notes, including `handoff.md`.
 - `assets/`: source images and design files.
-- `exports/`: finished things to share, like the BACKLOG tile pictures.
-- `scratch/`: throwaway tests. Not saved in git.
+
+Kept on my computer only, not on GitHub: `docs/` working notes (`handoff.md`, `private/`), `exports/`, `scratch/` and `shortcuts/`.
 
 (C) 1979-2026 spreck79 · [spreck79.com](https://spreck79.com)

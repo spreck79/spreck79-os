@@ -1,6 +1,19 @@
+# My working files: never on GitHub
+scratch/
+shortcuts/
+docs/handoff.md
+docs/private/
+exports/
+
+# Tools, builds and secrets
+node_modules/
+dist/
+build/
+.env
+.env.*
+.claude/settings.local.json
+
+# System clutter
 *.log
 .DS_Store
 Thumbs.db
-.claude/settings.local.json
-scratch/
-exports/**/*.zip
