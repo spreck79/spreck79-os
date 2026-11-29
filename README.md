@@ -25,9 +25,11 @@ Before each push, bump the `?v=` number on the script and style links in `site/i
 
 - `site/`: everything that gets published. Nothing else goes in here.
   - `index.html`: the page.
-  - `style.css`: everything visual, built on the spreck79 design system's tokens.
+  - `favicon.ico`: the browser tab icon.
+  - `css/tokens.css`: the spreck79 design system's colors, fonts, spacing and corners (a copy; don't edit by hand).
+  - `css/style.css`: everything visual for the desktop, built on those tokens.
   - `js/`: the virtual disk (`fs.js`), window manager (`wm.js`), S79-DOS (`dos.js`), the apps (`apps.js`), BACKLOG (`backlog.js`), icons and the shell (`shell.js`).
-  - `assets/`: logos, icons and the link preview picture the page uses.
+  - `images/`: the spreck79 logos and icons (copies from the design system) and the link preview picture.
   - `CNAME`: the os.spreck79.com address.
 - `.github/workflows/pages.yml`: publishes `site/`.
 

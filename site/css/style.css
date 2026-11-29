@@ -1,15 +1,7 @@
-/* spreck79 3.1 — built on the spreck79 design system (Prairie + Prairie dark) */
+/* spreck79 3.1 — built on the spreck79 design system (Prairie + Prairie dark).
+   The brand colors, spacing, corners and fonts come from tokens.css (a copy from the design system).
+   Below are only the extra colors a desktop needs: window frames, selection, fields, S79-DOS. */
 :root {
-  --surface: #F2EBDD;
-  --surface-alt: #E4D8C1;
-  --ink: #2E2620;
-  --ink-muted: #5E5245;
-  --line: #C9B897;
-  --primary: #9E3324;
-  --on-primary: #F2EBDD;
-  --secondary: #C08A2E;
-  --accent: #5F6E41;
-  --pop: #3E5C6B;
   --on-pop: #F2EBDD;
   --frame: #2E2620;
   --title-inactive: #E4D8C1;
@@ -19,16 +11,9 @@
   --field: #FBF7EF;
   --shadow: rgba(46, 38, 32, .55);
 
-  --display: Georgia, "Times New Roman", serif;
-  --sans: "Trebuchet MS", "Segoe UI", Verdana, system-ui, sans-serif;
+  --display: var(--font-display);
+  --sans: var(--font-sans);
   --mono: "Cascadia Mono", Consolas, "Lucida Console", "Courier New", monospace;
-
-  --space-2: 8px;
-  --space-4: 16px;
-  --space-6: 24px;
-  --space-12: 48px;
-  --radius-sm: 2px;
-  --radius-md: 8px;
 
   /* S79-DOS text mode */
   --dos-bg: #171310;
@@ -39,16 +24,9 @@
 }
 
 :root[data-theme="dark"] {
+  /* Windows sit on the lighter walnut and the desktop on the darker one, so these two swap here. */
   --surface: #241E19;
   --surface-alt: #171310;
-  --ink: #F2EBDD;
-  --ink-muted: #CDBFA3;
-  --line: #3D342B;
-  --primary: #E0735C;
-  --on-primary: #1A1613;
-  --secondary: #D9A441;
-  --accent: #A9B884;
-  --pop: #8FB0BF;
   --on-pop: #171310;
   --frame: #0d0b09;
   --title-inactive: #3D342B;
@@ -168,7 +146,8 @@ button, input, textarea, select { font: inherit; color: inherit; }
 }
 .icon .glyph { width: 40px; height: 40px; display: block; }
 .icon .glyph svg, .icon .glyph img { width: 40px; height: 40px; display: block; }
-.icon .label {
+.icon .label { /* undoes tokens.css's .label text style */
+  font-family: var(--sans); font-weight: 400; letter-spacing: normal;
   font-size: 12px; line-height: 15px; padding: 0 3px; color: var(--ink);
   max-width: 84px; overflow-wrap: anywhere;
 }

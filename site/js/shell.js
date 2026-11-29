@@ -253,7 +253,7 @@
     // "Bouncing 79": the spreck79 logo on a tile drifts around and bounces off the edges.
     // Every bounce switches the tile's color; a perfect corner hit gets a little celebration.
     const logos = {};
-    for (const [k, src] of [['color', 'assets/logo.svg'], ['white', 'assets/logo-white.svg']]) { const im = new Image(); im.src = src; logos[k] = im; }
+    for (const [k, src] of [['color', 'images/spreck79-logo.svg'], ['white', 'images/spreck79-logo-white.svg']]) { const im = new Image(); im.src = src; logos[k] = im; }
     const TILES = [['#F2EBDD', 'color'], ['#3E5C6B', 'white'], ['#9E3324', 'white'], ['#5F6E41', 'white'], ['#C08A2E', 'white']];
     function startBounce() {
       const s = el(); const cv = s.querySelector('canvas');

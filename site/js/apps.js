@@ -770,7 +770,7 @@
         const used = FS.used();
         // Both logos are in the page; the theme's CSS shows the right one, even after a theme switch.
         c.appendChild($(`<div class="about">
-          <img class="logo-light" src="assets/logo.svg" alt="spreck79"><img class="logo-dark" src="assets/logo-white.svg" alt="spreck79">
+          <img class="logo-light" src="images/spreck79-logo.svg" alt="spreck79"><img class="logo-dark" src="images/spreck79-logo-dark.svg" alt="spreck79">
           <h1>spreck79 3.1</h1>
           <p>All side quests. No main story.</p>
           <div class="stripes" style="width:100%;margin:6px 0"><i></i><i></i><i></i></div>
