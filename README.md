@@ -13,7 +13,7 @@ A Prairie-style retro desktop with its own command line, S79-DOS, running right 
 
 ## Run it on your computer
 
-Serve the `site` folder with any local web server and open it in a browser. (My own copy uses a small preview server that isn't in this repo.)
+Serve the `site` folder with any local web server and open it in a browser.
 
 ## Publish it
 
@@ -31,6 +31,8 @@ Before each push, bump the `?v=` number on the script and style links in `site/i
   - `CNAME`: the os.spreck79.com address.
 - `.github/workflows/pages.yml`: publishes `site/`.
 
-Only what runs and publishes the site is on GitHub. Working files, notes, source designs and tools stay on my computer.
+## License
+
+The code is MIT licensed; see `LICENSE`. The spreck79 name, logos, icons, banners and lettering are not covered by it: all rights reserved.
 
 (C) 1979-2026 spreck79 · [spreck79.com](https://spreck79.com)

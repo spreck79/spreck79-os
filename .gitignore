@@ -3,6 +3,10 @@ scratch/
 shortcuts/
 tools/
 .claude/
+CLAUDE.md
+CLAUDE.local.md
+*.local.*
+.vscode/
 assets/
 docs/handoff.md
 docs/private/
