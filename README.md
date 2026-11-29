@@ -13,11 +13,7 @@ A Prairie-style retro desktop with its own command line, S79-DOS, running right 
 
 ## Run it on your computer
 
-```
-node tools/serve.js
-```
-
-Then open http://localhost:7931.
+Serve the `site` folder with any local web server and open it in a browser. (My own copy uses a small preview server that isn't in this repo.)
 
 ## Publish it
 
@@ -33,9 +29,8 @@ Before each push, bump the `?v=` number on the script and style links in `site/i
   - `js/`: the virtual disk (`fs.js`), window manager (`wm.js`), S79-DOS (`dos.js`), the apps (`apps.js`), BACKLOG (`backlog.js`), icons and the shell (`shell.js`).
   - `assets/`: logos, icons and the link preview picture the page uses.
   - `CNAME`: the os.spreck79.com address.
-- `tools/serve.js`: the local preview server.
-- `assets/`: source images and design files.
+- `.github/workflows/pages.yml`: publishes `site/`.
 
-Kept on my computer only, not on GitHub: `docs/` working notes (`handoff.md`, `private/`), `exports/`, `scratch/` and `shortcuts/`.
+Only what runs and publishes the site is on GitHub. Working files, notes, source designs and tools stay on my computer.
 
 (C) 1979-2026 spreck79 · [spreck79.com](https://spreck79.com)

@@ -1,6 +1,9 @@
 # My working files: never on GitHub
 scratch/
 shortcuts/
+tools/
+.claude/
+assets/
 docs/handoff.md
 docs/private/
 exports/
@@ -11,7 +14,6 @@ dist/
 build/
 .env
 .env.*
-.claude/settings.local.json
 
 # System clutter
 *.log
